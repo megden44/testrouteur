@@ -1,0 +1,6 @@
+flask
+numpy
+networkx
+xarray
+netCDF4
+flask-cors
